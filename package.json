@@ -1,0 +1,13 @@
+{
+  "name": "my_demo_repo_sept_v003",
+  "version": "1.0.0",
+  "description": "Demo repo",
+  "main": "index.js",
+  "scripts": {},
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.3"
+  }
+}
